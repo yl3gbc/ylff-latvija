@@ -31,6 +31,12 @@ return [
     */
 
     'connections' => [
+        'duckdb' => [
+            'driver' => 'duckdb',
+            'database' => env('DB_DATABASE', database_path('award-system.duckdb')),
+            'prefix' => '',
+        ],
+
 
         'sqlite' => [
             'driver' => 'sqlite',

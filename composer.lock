@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e539735d259c34e3fa782887512a2730",
+    "content-hash": "8bfd9ab8ccd991e653895bdb1d673d42",
     "packages": [
         {
             "name": "brick/math",
@@ -6053,6 +6053,72 @@
             ],
             "time": "2026-11-12T10:33:36+00:00",
             "published-time": "2026-11-28T12:12:43+00:00"
+        },
+        {
+            "name": "thomas-0816/laravel-duckdb",
+            "version": "1.8",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/thomas-0816/laravel-duckdb.git",
+                "reference": "2f534411e4d045c42d0de2dc17ddb1979228d90c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/thomas-0816/laravel-duckdb/zipball/2f534411e4d045c42d0de2dc17ddb1979228d90c",
+                "reference": "2f534411e4d045c42d0de2dc17ddb1979228d90c",
+                "shasum": ""
+            },
+            "require": {
+                "ext-pdo_duckdb": "*",
+                "illuminate/collections": "^12 || ^13",
+                "illuminate/database": "^12 || ^13",
+                "illuminate/filesystem": "^12 || ^13",
+                "illuminate/support": "^12 || ^13",
+                "php": ">=8.2"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3",
+                "pestphp/pest": "^3.7 || ^4 || ^5",
+                "phpstan/phpstan": "^2.0",
+                "symfony/var-dumper": "^8 || ^7"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "DuckDb\\DuckDBServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "DuckDb\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Thomas Bley"
+                }
+            ],
+            "description": "Laravel Eloquent driver for DuckDB, powered by the PHP PDO Driver for DuckDB, modern analytics",
+            "keywords": [
+                "analytics",
+                "database",
+                "duckdb",
+                "eloquent",
+                "laravel",
+                "pdo"
+            ],
+            "support": {
+                "issues": "https://github.com/thomas-0816/laravel-duckdb/issues",
+                "source": "https://github.com/thomas-0816/laravel-duckdb/tree/1.8"
+            },
+            "time": "2026-09-30T03:39:56+00:00",
+            "published-time": "2026-09-30T03:56:34+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
